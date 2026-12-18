@@ -1,0 +1,12 @@
+# News items, newest first. Dates are YYYY-MM-DD.
+# Markdown links work in "text", e.g. [paper title](https://doi.org/...).
+#
+# This list is empty for now, so the News section is hidden on the home page.
+# Once you add items, also add News to the "nav" list in _config.yml.
+#
+# Example (remove the # signs):
+#
+# - date: 2026-02-25
+#   text: Two lab members presented at the IRAD 2026 International Conference in Nyankpala.
+
+[]

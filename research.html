@@ -1,0 +1,41 @@
+---
+layout: page
+title: Research
+permalink: /research/
+intro: >-
+  We study hydrology and water resources, and how climate change and land use
+  change alter them across space and time. Our work combines hydrological
+  modelling, climate projections, satellite data and field measurements,
+  mostly in West African river basins.
+---
+<nav class="jump" aria-label="Research themes">
+  <ul>
+    {% for t in site.data.research %}<li><a href="#{{ t.id }}">{{ t.title }}</a></li>{% endfor %}
+  </ul>
+</nav>
+
+{% for t in site.data.research %}
+<section class="research-theme" id="{{ t.id }}">
+  <div class="research-text">
+    <h2>{{ t.title }}</h2>
+    {{ t.body | markdownify }}
+  </div>
+  {% if t.image %}
+  <figure class="figure">
+    <img src="{{ '/assets/img/research/' | append: t.image | relative_url }}" alt="{{ t.caption }}" loading="lazy">
+    {% if t.caption %}<figcaption><span class="fig-num">Figure {{ forloop.index }}.</span> {{ t.caption }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
+  {% assign theme_pubs = site.data.publications | where_exp: "p", "p.themes contains t.id" %}
+  {% assign theme_journal = theme_pubs | where: "type", "journal" %}
+  {% if theme_pubs.size > 0 %}
+  <div class="theme-papers">
+    <h3>Recent papers on this theme</h3>
+    <ol class="pubs">
+      {% for p in theme_journal limit: 3 %}{% include publication.html pub=p %}{% endfor %}
+    </ol>
+    {% if theme_pubs.size > 3 %}<p class="more"><a href="{{ '/publications/' | relative_url }}?theme={{ t.id }}">See all {{ theme_pubs.size }} papers on this theme</a></p>{% endif %}
+  </div>
+  {% endif %}
+</section>
+{% endfor %}

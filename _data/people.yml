@@ -1,0 +1,66 @@
+# One entry per person. Fields:
+#   name       Full name as shown on the site
+#   pub_name   Name exactly as written in author lists, e.g. "Gyamfi, C."
+#              Lab members are shown in bold in the publication lists.
+#   group      Must match one of the people_groups in _config.yml
+#   title      Position, e.g. "PhD student (2024–)"
+#   photo      File in assets/img/people/ (optional; initials are shown if missing)
+#   interests  One short line (shown when there is no bio)
+#   bio        A short paragraph about the person (Markdown allowed)
+#   email, website   Optional
+#   alumni     true for former members (listed at the bottom of the People page)
+#   now        For alumni: where they went next
+#
+# The principal investigator can also list degrees under "education".
+#
+# To add a student, copy this example, remove the # signs, and fill it in:
+#
+# - name: Ama Mensah
+#   pub_name: "Mensah, A."
+#   group: PhD students
+#   title: PhD student (2024–)
+#   photo: ama-mensah.jpg
+#   bio: >-
+#     Ama is a hydrologist working on flood modelling in urban catchments.
+
+- name: Charles Gyamfi, PhD
+  pub_name: "Gyamfi, C."
+  group: Principal investigator
+  title: Department of Civil Engineering, KNUST
+  photo: charles-gyamfi.jpg
+  email: charlesgyamfi@knust.edu.gh
+  bio: |
+    Dr. Charles Gyamfi leads the HUNE Lab in the Department of Civil
+    Engineering at Kwame Nkrumah University of Science and Technology. He is a
+    hydrologist and water resources engineer whose work asks how climate
+    change and land use change are altering rainfall, river flow, groundwater
+    and water quality, and how those changes play out across space and time.
+
+    His group works mainly in West African river basins, including the Volta,
+    Pra, Densu and Kulpawn, combining hydrological modelling, climate model
+    projections, satellite data and field measurements. His doctoral research
+    at Tshwane University of Technology modelled the hydrological effects of
+    land use change in the Olifants Basin, South Africa.
+  education:
+    - degree: PhD in Civil Engineering
+      institution: Tshwane University of Technology, Pretoria, South Africa
+    - degree: MSc in Water Resources Engineering and Management
+      institution: Kwame Nkrumah University of Science and Technology, Kumasi, Ghana
+    - degree: BSc in Civil Engineering
+      institution: Kwame Nkrumah University of Science and Technology, Kumasi, Ghana
+
+- name: Kelvin Darko Agyei
+  pub_name: "Agyei, K. D."
+  group: MPhil and MSc students
+  title: MPhil student
+  photo: kelvin-darko-agyei.jpg
+  bio: >-
+    Kelvin Darko Agyei is a hydrologist from Ghana interested in water balance
+    modeling, groundwater recharge and flood forecasting in data-scarce
+    basins, and in applying these tools to the hydrology of early Mars. As an
+    MPhil student in the lab, he combined a soil water balance model with
+    satellite data to show that raising irrigation efficiency in the
+    peri-urban Wiwi sub-basin can turn groundwater recharge negative. He also
+    developed a hybrid machine-learning model that captured extreme inflows
+    to the Akosombo reservoir and mapped how climate change will shift
+    rice-growing areas in Ghana. He has been part of the lab since 2025.

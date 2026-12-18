@@ -1,0 +1,89 @@
+---
+layout: page
+title: Publications
+permalink: /publications/
+---
+{% assign journals = site.data.publications | where: "type", "journal" %}
+{% assign chapters = site.data.publications | where: "type", "chapter" %}
+{% assign talks = site.data.publications | where: "type", "conference" %}
+
+<div class="pubs-intro">
+  <p>Lab members are shown in bold. Titles link to the published paper where a DOI is available.
+  {% for item in site.profiles %}{% if item.name == "Google Scholar" %}The most up-to-date list is on <a href="{{ item.url }}">Google Scholar</a>.{% endif %}{% endfor %}</p>
+  <div class="theme-filter" id="theme-filter" hidden>
+    <p><span id="theme-filter-text"></span> <a href="{{ '/publications/' | relative_url }}">Show all publications</a></p>
+  </div>
+  <nav class="jump" aria-label="Publication types">
+    <ul>
+      {% if journals.size > 0 %}<li><a href="#journal">Journal articles ({{ journals.size }})</a></li>{% endif %}
+      {% if chapters.size > 0 %}<li><a href="#chapter">Book chapters ({{ chapters.size }})</a></li>{% endif %}
+      {% if talks.size > 0 %}<li><a href="#conference">Conference papers ({{ talks.size }})</a></li>{% endif %}
+    </ul>
+  </nav>
+</div>
+
+{% if journals.size > 0 %}
+<section class="pub-type" id="journal" aria-labelledby="h-journal">
+  <h2 class="type-title" id="h-journal">Journal articles</h2>
+  {% assign years = journals | group_by: "year" | sort: "name" | reverse %}
+  {% for y in years %}
+  <div class="year-group">
+    <h3 class="year">{{ y.name }}</h3>
+    <ol class="pubs">
+      {% for p in y.items %}{% include publication.html pub=p %}{% endfor %}
+    </ol>
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+
+{% if chapters.size > 0 %}
+<section class="pub-type" id="chapter" aria-labelledby="h-chapter">
+  <h2 class="type-title" id="h-chapter">Book chapters</h2>
+  {% assign years = chapters | group_by: "year" | sort: "name" | reverse %}
+  {% for y in years %}
+  <div class="year-group">
+    <h3 class="year">{{ y.name }}</h3>
+    <ol class="pubs">
+      {% for p in y.items %}{% include publication.html pub=p %}{% endfor %}
+    </ol>
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+
+{% if talks.size > 0 %}
+<section class="pub-type" id="conference" aria-labelledby="h-conference">
+  <h2 class="type-title" id="h-conference">Conference papers and talks</h2>
+  {% assign years = talks | group_by: "year" | sort: "name" | reverse %}
+  {% for y in years %}
+  <div class="year-group">
+    <h3 class="year">{{ y.name }}</h3>
+    <ol class="pubs">
+      {% for p in y.items %}{% include publication.html pub=p %}{% endfor %}
+    </ol>
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+
+<script>
+  // Shows only one research theme's papers when the address ends in ?theme=<id>
+  (function () {
+    var themes = { {% for t in site.data.research %}{{ t.id | jsonify }}: {{ t.title | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %} };
+    var id = new URLSearchParams(window.location.search).get("theme");
+    if (!id || !themes[id]) return;
+    var shown = 0;
+    document.querySelectorAll(".pub").forEach(function (li) {
+      var match = (" " + (li.dataset.themes || "") + " ").indexOf(" " + id + " ") !== -1;
+      li.hidden = !match;
+      if (match) shown++;
+    });
+    document.querySelectorAll(".year-group, .pub-type").forEach(function (g) {
+      g.hidden = !g.querySelector(".pub:not([hidden])");
+    });
+    document.querySelector(".jump").hidden = true;
+    document.getElementById("theme-filter-text").textContent = "Showing " + shown + " papers on " + themes[id].toLowerCase() + ".";
+    document.getElementById("theme-filter").hidden = false;
+  })();
+</script>

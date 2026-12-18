@@ -1,0 +1,14 @@
+---
+layout: page
+title: News
+permalink: /news/
+---
+{% assign news = site.data.news | sort: "date" | reverse %}
+<ol class="news news-full">
+  {% for n in news %}
+  <li>
+    <time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%B %-d, %Y" }}</time>
+    <div class="news-text">{{ n.text | markdownify }}</div>
+  </li>
+  {% endfor %}
+</ol>

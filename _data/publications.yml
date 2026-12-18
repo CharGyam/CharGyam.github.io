@@ -1,0 +1,526 @@
+# Publications. The site groups them by type, then by year (newest first).
+#
+#   type      journal, chapter or conference
+#   title, authors, venue, year   required
+#   doi       full https://doi.org/... link (optional)
+#   pdf, code, data               optional links
+#   themes    which research themes the paper belongs to; these ids come from
+#             _data/research.yml. The Research page lists a theme's newest papers.
+#   selected  true also shows the paper on the home page
+#
+# "Gyamfi, C." is shown in bold because it matches pub_name in people.yml.
+# To add a paper, copy an entry, paste it at the top of its section and edit it.
+
+# ---------- Journal articles ----------
+
+- type: journal
+  year: 2025
+  title: "Effects of Land Use/Cover Change on the Water Quality of Lake Bosomtwe"
+  authors: ["Akyeampong, V.", "Adjei, K. A.", "Gyamfi, C."]
+  venue: "Scientific African, e03159"
+  doi: https://doi.org/10.1016/j.sciaf.2025.e03159
+  themes: [catchments, quality]
+
+- type: journal
+  year: 2025
+  title: "Effects of land use and land cover changes on ecosystem services and functions in the Kulpawn River Basin of Ghana"
+  authors: ["Zakari, O.", "Gyamfi, C.", "Ofosu, S. A.", "Boakye, E.", "Apafo, S. T.", "Anornu, G. K.", "Baatuuwie, B. N."]
+  venue: "Regional Sustainability, 100277"
+  doi: https://doi.org/10.1016/j.regsus.2025.100277
+  themes: [catchments]
+
+- type: journal
+  year: 2025
+  title: "Exploring the possibility of utilizing surface water run-off and shallow groundwater for improving rice productivity in semi-arid climate of Burkina Faso"
+  authors: ["Kima, A. S.", "Sandwidi, B. W. B.", "Gyamfi, C.", "Bonaventure, S. A. K. S. B.", "Tougri, S.", "Kima, E."]
+  venue: "Environmental and Water Sciences, public Health and Territorial Intelligence Journal, 9(2), 1211-1220"
+  themes: [catchments, groundwater]
+
+- type: journal
+  year: 2025
+  title: "Assessment of Water Quality for Irrigation in the Keta Wetland using Ionic Ratios and Irrigation Indices"
+  authors: ["Adjei, A.", "Gyamfi, C.", "Egbi, D. C.", "Gibrilla, A.", "Laar, C."]
+  venue: "Journal of the Ghana Institution of Engineering, 25(2)"
+  doi: https://doi.org/10.56049/jghie.v25i2.343
+  themes: [quality]
+
+- type: journal
+  year: 2025
+  title: "Hybrid AHP-Machine Learning Modelling of Groundwater Recharge Potential Under Land Use and Climate Change in Tropical Basins: Implications for Sustainable Water Management"
+  authors: ["Arthur, E.", "Gyamfi, C.", "Anyemedu, F. O. K.", "Anim-Gyampo, M."]
+  venue: "Environmental and Sustainability Indicators, 100796"
+  doi: https://doi.org/10.1016/j.indic.2025.100796
+  themes: [climate, catchments, groundwater]
+  selected: true
+
+- type: journal
+  year: 2025
+  title: "Spatio-temporal distribution of aquatic macrophytes in the Lower Volta Basin, Ghana"
+  authors: ["Boamah Appiah, L.", "Gyamfi, C.", "Nyamekye, C.", "Quaye Ballard, J.", "Anornu, G. K."]
+  venue: "Discover Environment, 3(1), 34"
+  doi: https://doi.org/10.1007/s44274-025-00222-w
+  themes: [quality, satellites]
+
+- type: journal
+  year: 2025
+  title: "Biophysical effects of land cover changes in West Africa: a systematic review"
+  authors: ["Seydou, A. N. Y.", "Sy, S.", "Quesada, B.", "Bliefernicht, J.", "Manevski, K.", "Amekudzi, L. K.", "Appiah-Adjei, E. K.", "Ogunjobi, K. O.", "Traore, B.", "Gyamfi, C.", "Kunstmann, H."]
+  venue: "Environmental Research Letters, 20, 073001"
+  doi: https://doi.org/10.1088/1748-9326/addbf4
+  themes: [climate, catchments]
+
+- type: journal
+  year: 2025
+  title: "Origin, Hydrogeochemical Evolution, and Human Health Risk Assessment of Surface and Groundwater in the Densu Delta Ramsar Site, Ghana"
+  authors: ["Kusi-Afrakoma, Z.", "Gyamfi, C.", "Laar, C.", "Gibrilla, A.", "Annan, K. K.", "Asante, O. K.", "Anornu, G. K."]
+  venue: "Science of The Total Environment, 984, 179694"
+  doi: https://doi.org/10.1016/j.scitotenv.2025.179694
+  themes: [groundwater, quality]
+
+- type: journal
+  year: 2025
+  title: "Spatial and Temporal Dynamics of Groundwater Vulnerability to Contaminants under Climate and Land Use Changes in the Pra and Ankobra Basins"
+  authors: ["Arthur, E.", "Gyamfi, C.", "Anyemedu, F. O. K.", "Gyampo, M."]
+  venue: "Watershed Ecology and the Environment, 7, 208–229"
+  doi: https://doi.org/10.1016/j.wsee.2025.05.001
+  themes: [climate, groundwater, quality]
+
+- type: journal
+  year: 2025
+  title: "Reservoir ecological health assessment methods: A systematic review"
+  authors: ["Biney, E. S.", "Gyamfi, C.", "Karikari, A. Y.", "Darko, D."]
+  venue: "Ecological Indicators, 171, 113130"
+  doi: https://doi.org/10.1016/j.ecolind.2025.113130
+  themes: [quality]
+
+- type: journal
+  year: 2024
+  title: "Hydrochemical evolution of groundwater in Soubré and Gagnoa counties, Côte d’Ivoire"
+  authors: ["Kouacou, B. A.", "Anornu, G.", "Gibrilla, A.", "Adiaffi, B.", "Gyamfi, C."]
+  venue: "Groundwater for Sustainable Development, 24, 101079"
+  doi: https://doi.org/10.1016/j.gsd.2024.101079
+  themes: [groundwater, quality]
+
+- type: journal
+  year: 2024
+  title: "Sediment transport dynamics in a semi-arid reservoir environment: A case study of the Weija dam"
+  authors: ["Appiah, G.", "Gyamfi, C.", "Fynn, O. F.", "Opoku, E. K.", "Anyemedu, F. O. K.", "Turkson, J."]
+  venue: "Science and Development, 9(1), 130-147"
+  themes: [catchments]
+
+- type: journal
+  year: 2024
+  title: "Ghana's water safety journey: a review of efforts towards risked-based water quality management"
+  authors: ["Duku, G. A.", "Appiah-Effah, E.", "Gyamfi, C.", "Biritwum, K. B."]
+  venue: "Journal of Water and Health, 22(12), 2370-2384"
+  doi: https://doi.org/10.2166/wh.2024.371
+  themes: [quality]
+
+- type: journal
+  year: 2024
+  title: "Evaluating water balance components in a tropical ecological zone under land use changes"
+  authors: ["Nsiah, J. J.", "Awotwi, A.", "Gyamfi, C.", "Anornu, G. K.", "Boakye, E.", "Darko, S.", "Ackom, E. K."]
+  venue: "Ecohydrology & Hydrobiology, 25(3), 586-597"
+  doi: https://doi.org/10.1016/j.ecohyd.2024.09.007
+  themes: [catchments]
+
+- type: journal
+  year: 2024
+  title: "Mapping and estimating water quality parameters in the Volta Lake’s Kpong Headpond of Ghana using regression model and Landsat 8"
+  authors: ["Boamah Appiah, L.", "Nyamekye, C.", "Gyamfi, C.", "Ballard, J. Q.", "Anornu, G. K."]
+  venue: "Cogent Engineering, 11(1), 2307165"
+  doi: https://doi.org/10.1080/23311916.2024.2307165
+  themes: [quality, satellites]
+
+- type: journal
+  year: 2024
+  title: "Site-specific condition evaluation for managed aquifer recharge (MAR) site selection in granitic aquifers, Ghana"
+  authors: ["Acheampong, A.", "Anornu, G. K.", "Owusu-Nimo, F.", "Gyamfi, C.", "Abass, G."]
+  venue: "Water Supply, 24(5), 1842-1858"
+  doi: https://doi.org/10.2166/ws.2024.087
+  themes: [groundwater]
+
+- type: journal
+  year: 2023
+  title: "Projections of precipitation extremes over the Volta Basin: Insight from CanESM2 regional climate model under RCP 4.5 and 8.5 forcing scenarios"
+  authors: ["Gyamfi, C.", "Adjei, K. A.", "Boakye, E.", "Anornu, G. K.", "Ndambuki, J. M."]
+  venue: "Environment, Development and Sustainability, 26(10), 24971-25005"
+  doi: https://doi.org/10.1007/s10668-023-03666-3
+  themes: [climate]
+  selected: true
+
+- type: journal
+  year: 2023
+  title: "Capability of satellite rainfall products in simulating stream flows in the Black Volta Basin"
+  authors: ["Logah, F. Y.", "Obuobie, E.", "Adjei, K. A.", "Gyamfi, C.", "Odai, S. N."]
+  venue: "Sustainable Water Resources Management, 9(3), 1-14"
+  doi: https://doi.org/10.1007/s40899-023-00871-w
+  themes: [catchments, satellites]
+
+- type: journal
+  year: 2023
+  title: "Aquifer characteristics in the basement complex of Lere, Kaduna North Western Nigeria"
+  authors: ["Michaels, S. P.", "Gibrilla, A.", "Gyamfi, C.", "Eduvie, M. O.", "Anornu, G. K."]
+  venue: "Sustainable Water Resources Management, 9(3), 66"
+  doi: https://doi.org/10.1007/s40899-023-00837-y
+  themes: [groundwater]
+
+- type: journal
+  year: 2023
+  title: "Impacts of Retention Basins on Downstream Flood Peak Attenuation in the Odaw River Basin, Ghana"
+  authors: ["Acheampong, J. N.", "Gyamfi, C.", "Arthur, E."]
+  venue: "Journal of hydrology: Regional Studies, 47, 101364"
+  doi: https://doi.org/10.1016/j.ejrh.2023.101364
+  themes: [catchments]
+  selected: true
+
+- type: journal
+  year: 2023
+  title: "Evaluation of groundwater vulnerability using GIS-based DRASTIC model in Greater Monrovia, Montserrado County, Liberia"
+  authors: ["Koon, A. B.", "Anornu, G. K.", "Dekongmen, B. W.", "Sunkari, E. D.", "Agyare, A.", "Gyamfi, C."]
+  venue: "Urban Climate, 48, 101427"
+  doi: https://doi.org/10.1016/j.uclim.2023.101427
+  themes: [groundwater, satellites]
+
+- type: journal
+  year: 2023
+  title: "Small hydropower development potential in the Densu River Basin, Ghana"
+  authors: ["Yankey, B. E.", "Gyamfi, C.", "Arthur, E.", "Dekongmen, B. W.", "Asantewaa-Tannor, P.", "Tawiah, J. K.", "Mends, L. G."]
+  venue: "Journal of Hydrology: Regional Studies, 45, 101304"
+  doi: https://doi.org/10.1016/j.ejrh.2022.101304
+  themes: [catchments]
+
+- type: journal
+  year: 2023
+  title: "Statistical evaluation of Jason-2 satellite altimetry products in a trans-boundary river basin; the case study of the White Volta River basin in Ghana"
+  authors: ["Darko, S.", "Adjei, K. A.", "Gyamfi, C.", "Odai, S. N."]
+  venue: "Modeling Earth Systems and Environment, 1-13"
+  doi: https://doi.org/10.1007/s40808-022-01655-5
+  themes: [satellites]
+
+- type: journal
+  year: 2023
+  title: "Evaluating drippers-plants spacing for improving tomato yield and water productivity under the drip irrigation system in Sudanian Climate, Burkina Faso"
+  authors: ["Kima, A. S.", "Gyamfi, C.", "Kima, E.", "Ouédraogo, C.", "Traoré, O.", "Wang, Y.", "Traoré, S.", "Sangaré, A. K."]
+  venue: "Journal of Irrigation and Drainage Engineering, 150(2)"
+  doi: https://doi.org/10.1061/JIDEDH.IRENG-10172
+  themes: []
+
+- type: journal
+  year: 2023
+  title: "Quantification of nitrate contamination sources in groundwater from the Anayari catchment using major ions, stable isotopes, and Bayesian mixing model, Ghana"
+  authors: ["Zakaria, N.", "Gibrilla, A.", "Owusu-Nimo, F.", "Adomako, D.", "Anornu, G. K.", "Fianko, J. R.", "Gyamfi, C."]
+  venue: "Environmental Earth Sciences, 82(16), 381"
+  doi: https://doi.org/10.1007/s12665-023-11068-x
+  themes: [groundwater, quality]
+
+- type: journal
+  year: 2022
+  title: "Reservoir sedimentation and spatiotemporal land use changes in their watersheds: the case of two sub-catchments of the White Volta Basin"
+  authors: ["Atulley, J. A.", "Adjei, K. A.", "Gyamfi, C.", "Owusu-Ansah, E. D.", "Adonadaga, M. A.", "Nii, O. S."]
+  venue: "Environmental Monitoring and Assessment, 194(11), 809"
+  doi: https://doi.org/10.1007/s10661-022-10431-y
+  themes: [catchments, satellites]
+
+- type: journal
+  year: 2022
+  title: "Implications of Land Use/Land Cover Changes and Climate Change on Black Volta Basin Future Water Resources in Ghana"
+  authors: ["Abungba, J. A.", "Adjei, K. A.", "Gyamfi, C.", "Odai, S. N.", "Pingale, S. M.", "Khare, D."]
+  venue: "Sustainability, 14(19), 12383"
+  doi: https://doi.org/10.3390/su141912383
+  themes: [climate, catchments]
+
+- type: journal
+  year: 2022
+  title: "Performance Evaluation of Near-Real-Time Satellite Rainfall Estimates over Three Distinct Climatic Zones in Tropical West-Africa"
+  authors: ["Echeta, O. C.", "Adjei, K. A.", "Andam-Akorful, S. A.", "Gyamfi, C.", "Darko, D.", "Odai, S. N.", "Kwarteng, E. V. S."]
+  venue: "Environmental Processes, 9(4), 1-34"
+  doi: https://doi.org/10.1007/s40710-022-00613-8
+  themes: [climate, satellites]
+
+- type: journal
+  year: 2022
+  title: "Modelling the recent variations of water balance components and water availability within the Senegal River basin: using WEAP21 model"
+  authors: ["Thiam, M.", "Adjei, K. A.", "Niang, A.", "Gyamfi, C.", "Odai, S. N.", "Kane, A."]
+  venue: "Modelling Earth Systems and Environment, 8(4), 4517-4528"
+  themes: [catchments]
+
+- type: journal
+  year: 2022
+  title: "Groundwater recharge estimation and potential recharge mapping in the Afram Plains of Ghana using SWAT and remote sensing techniques"
+  authors: ["Dekongmen, B. W.", "Anornu, G. K.", "Kabo-Bah, A. T.", "Larbi, I.", "Sunkari, E. D.", "Dile, Y. T.", "Agyare, A.", "Gyamfi, C."]
+  venue: "Groundwater for Sustainable Development, 17, 100741"
+  doi: https://doi.org/10.1016/j.gsd.2022.100741
+  themes: [catchments, groundwater, satellites]
+
+- type: journal
+  year: 2021
+  title: "Impact of post-reclamation of soil by large-scale, small-scale and illegal mining on water balance components and sediment yield: Pra River Basin case study"
+  authors: ["Awotwi, A.", "Anornu, G. K.", "Quaye-Ballard, J. A.", "Annor, T.", "Nti, I. K.", "Odai, S. N.", "Arhin, E.", "Gyamfi, C."]
+  venue: "Soil & Tillage Research, 211, 105026"
+  doi: https://doi.org/10.1016/j.still.2021.105026
+  themes: [catchments]
+
+- type: journal
+  year: 2021
+  title: "Estimating the spatial distribution of evapotranspiration within the Pra River Basin of Ghana"
+  authors: ["Nsiah, J. J.", "Gyamfi, C.", "Anornu, G. K.", "Odai, S. N."]
+  venue: "Heliyon, 7(4), e06828"
+  doi: https://doi.org/10.1016/j.heliyon.2021.e06828
+  themes: [catchments, satellites]
+
+- type: journal
+  year: 2021
+  title: "Evaluation of CORDEX Africa Multi-Model Precipitation Simulations over the Pra River Basin, Ghana"
+  authors: ["Gyamfi, C.", "Tindan, J. Z.", "Kifanyi, G. E."]
+  venue: "Journal of Hydrology: Regional Studies, 35, 100815"
+  doi: https://doi.org/10.1016/j.ejrh.2021.100815
+  themes: [climate]
+
+- type: journal
+  year: 2021
+  title: "Evaluation of RFE Satellite Precipitation and its Use in Streamflow Simulation in Poorly Gauged Basins"
+  authors: ["Darko, S.", "Adjei, K. A.", "Gyamfi, C.", "Odai, S. N.", "Osei-Wusuansa, H."]
+  venue: "Environmental Processes, 8, 691–712"
+  doi: https://doi.org/10.1007/s40710-021-00495-2
+  themes: [climate, catchments, satellites]
+
+- type: journal
+  year: 2021
+  title: "Multivariate Statistical Analysis of Water Quality of the Densu River, Ghana"
+  authors: ["Gyimah, R. A. A.", "Gyamfi, C.", "Anornu, G. K.", "Karikari, A. Y.", "Tsyawo, F. W."]
+  venue: "International Journal of River Basin Management, 19(2), 189-199"
+  doi: https://doi.org/10.1080/15715124.2020.1803337
+  themes: [quality]
+
+- type: journal
+  year: 2021
+  title: "Coupling SWAT and Bathymetric data in modelling reservoir catchment hydrology"
+  authors: ["Kwarteng, E. A.", "Gyamfi, C.", "Anyemedu, F. O. K.", "Adjei, K. A.", "Anornu, G. K."]
+  venue: "Spatial Information Research, 29(1), 55-69"
+  doi: https://doi.org/10.1007/s41324-020-00337-7
+  themes: [catchments]
+
+- type: journal
+  year: 2021
+  title: "Evaluation and Comparison of Satellite Rainfall Products in the Black Volta Basin"
+  authors: ["Logah, F. Y.", "Adjei, K. A.", "Obuobie, E.", "Gyamfi, C.", "Odai, S. N."]
+  venue: "Environmental Processes, 8, 119–137"
+  doi: https://doi.org/10.1007/s40710-020-00465-0
+  themes: [satellites]
+
+- type: journal
+  year: 2020
+  title: "Potential for Small Hydropower Development in the Lower Pra River Basin, Ghana"
+  authors: ["Arthur, E.", "Anyemedu, F. O. K.", "Gyamfi, C.", "Asantewaa – Tannor, P.", "Adjei, K. A.", "Anornu, G. K.", "Odai, S. N."]
+  venue: "Journal of Hydrology: Regional Studies, 32, 100757"
+  doi: https://doi.org/10.1016/j.ejrh.2020.100757
+  themes: [catchments]
+
+- type: journal
+  year: 2020
+  title: "Spatial Evaluation of Land Use Variability on Water Quality of the Densu Basin, Ghana"
+  authors: ["Gyimah, R. A. A.", "Karikari, A. Y.", "Gyamfi, C.", "Asantewaa – Tannor, P.", "Anornu, G. K."]
+  venue: "Water Supply, 20 (8), 3000–3013"
+  doi: https://doi.org/10.2166/ws.2020.187
+  themes: [catchments, quality, satellites]
+
+- type: journal
+  year: 2020
+  title: "Performance evaluation of Africa CORDEX regional climate models: case of Kpong irrigation scheme, Ghana"
+  authors: ["Ashaley, J.", "Anornu, G. K.", "Awotwi, A.", "Gyamfi, C.", "Anim-Gyampo, M."]
+  venue: "Spatial Information Research, 28, 735-753"
+  doi: https://doi.org/10.1007/s41324-020-00331-z
+  themes: [climate]
+
+- type: journal
+  year: 2020
+  title: "Assessment of Hydro-Climatic Variability for the Black Volta Basin of Ghana"
+  authors: ["Abungba, J. A, Khare, D.", "Pingale, S.", "Adjei, K. A.", "Gyamfi, C.", "Odai, S. N."]
+  venue: "Earth Systems and Environment, 4, 739-755"
+  doi: https://doi.org/10.1007/s41748-020-00171-9
+  themes: [climate]
+
+- type: journal
+  year: 2019
+  title: "Evolutional characteristics of hydro-meteorological drought studied using standardized indices and wavelet analysis"
+  authors: ["Gyamfi, C.", "Adjei, K. A.", "Anornu, G. K.", "Ndambuki, J. M.", "Odai, S. N."]
+  venue: "Modeling Earth Systems and Environment, 5(2), 455-469"
+  doi: https://doi.org/10.1007/s40808-019-00569-z
+  themes: [climate]
+  selected: true
+
+- type: journal
+  year: 2019
+  title: "Quantitative management of groundwater resources in regional aquifers under uncertainty: A retrospective optimization approach"
+  authors: ["Kifanyi, G. E.", "Ndambuki, J. M.", "Odai, S. N.", "Gyamfi, C."]
+  venue: "Groundwater for Sustainable Development, 8, 530-540"
+  doi: https://doi.org/10.1016/j.gsd.2019.02.005
+  themes: [groundwater]
+
+- type: journal
+  year: 2017
+  title: "Groundwater recharge modelling in a large-scale basin: An example using the SWAT hydrologic model"
+  authors: ["Gyamfi, C.", "Ndambuki, J. M.", "Anornu, G. K.", "Kifanyi, G. E."]
+  venue: "Modelling Earth Systems and Environment, 3(4), 1361-1369"
+  doi: https://doi.org/10.1007/s40808-017-0383-z
+  themes: [catchments, groundwater]
+
+- type: journal
+  year: 2016
+  title: "Hydrological responses to land use/cover changes in the Olifants Basin, South Africa"
+  authors: ["Gyamfi, C.", "Ndambuki, J. M.", "Salim, R. W."]
+  venue: "Water, 8, 588"
+  doi: https://doi.org/10.3390/w8120588
+  themes: [catchments]
+
+- type: journal
+  year: 2016
+  title: "Simulation of sediment yield in a semi-arid River Basin under changing land use: An integrated approach of hydrologic modelling and principal component analysis"
+  authors: ["Gyamfi, C.", "Ndambuki, J. M.", "Salim, R. W."]
+  venue: "Sustainability, 8, 1133"
+  doi: https://doi.org/10.3390/su8111133
+  themes: [catchments]
+
+- type: journal
+  year: 2016
+  title: "Using GIS for spatial exploratory analysis of borehole data: A first-hand approach towards groundwater development"
+  authors: ["Gyamfi, C.", "Ndambuki, J. M.", "Diabene, P. Y.", "Kifanyi, G. E.", "Alexander, A.", "Githuku, C. R."]
+  venue: "Journal of Science and Technology, 36(1), 38–48"
+  doi: https://doi.org/10.4314/just.v36i1.7
+  themes: [groundwater, satellites]
+
+- type: journal
+  year: 2016
+  title: "Application of SWAT model to the Olifants Basin: calibration, validation and uncertainty analysis"
+  authors: ["Gyamfi, C.", "Ndambuki, J. M.", "Salim, R. W."]
+  venue: "Journal of Water Resource and Protection, 8, 397- 410"
+  doi: https://doi.org/10.4236/jwarp.2016.83033
+  themes: [catchments]
+
+- type: journal
+  year: 2016
+  title: "Spatial variability modelling of soil erodibility index in relation to some soil properties at field scale"
+  authors: ["Gyamfi, C.", "Ndambuki, J. M.", "Salim, R. W."]
+  venue: "Environment and Natural Resources Research, 6 (2), 16–27"
+  doi: https://doi.org/10.5539/enrr.v6n2p16
+  themes: [satellites]
+
+- type: journal
+  year: 2016
+  title: "A historical analysis of rainfall trend in the Olifants Basin in South Africa"
+  authors: ["Gyamfi, C.", "Ndambuki, J. M.", "Salim, R. W."]
+  venue: "Earth Science Research, 5 (1), 129-142"
+  doi: https://doi.org/10.5539/esr.v5n1p129
+  themes: [climate]
+
+- type: journal
+  year: 2014
+  title: "Groundwater potential for rural water supply: A sustainability assessment of boreholes in the Bawku West District, Ghana"
+  authors: ["Diabene, P. Y.", "Gyamfi, C."]
+  venue: "Journal of Environmental Science and Water Resources, 3 (5), 110-117"
+  themes: [groundwater]
+
+- type: journal
+  year: 2014
+  title: "Mapping potential areas in the upper west region of Ghana for the implementation of agricultural water management interventions: GIS and remote sensing approach"
+  authors: ["Diabene, P. Y.", "Gyamfi, C.", "Odai, S. N.", "Annor, F. O."]
+  venue: "International Journal of Development and Sustainability, 3(11), 2059–2076"
+  themes: [satellites]
+
+- type: journal
+  year: 2013
+  title: "Application of the CCME-WQI model in assessing the water quality of the Aboabo River, Kumasi-Ghana"
+  authors: ["Gyamfi, C.", "Boakye, R.", "Awuah, E.", "Anyemedu, F. O. K."]
+  venue: "Journal of Sustainable Development, 6 (10), 1-7"
+  doi: https://doi.org/10.5539/jsd.v6n10p1
+  themes: [quality]
+
+- type: journal
+  year: 2013
+  title: "Conflict prevention and resolution mechanisms in water resources management: A perspective from the Black Volta Basin- Ghana"
+  authors: ["Gyamfi, C.", "Odai, S. N.", "Anornu, G. K.", "Annor, F. O."]
+  venue: "International Journal of Development and Sustainability, 2 (2), 1346-1356"
+  themes: []
+
+# ---------- Book chapters ----------
+
+- type: chapter
+  year: 2023
+  title: "Perspective Chapter: Validation of SMOS Satellite Soil Moisture Estimates Using Capacitance Probes Over the Different Ecological Zones in Northern Ghana"
+  authors: ["Lamptey, P. N.", "Adjei, K. A.", "Gyamfi, C.", "Yeboah, A. A.", "Doe, C. E.", "Aboagye-Ntow, S."]
+  venue: "In Datta R. et al. (Ed.) New Insights in Soil - Water Relationship (pp 1-17). IntechOpen"
+  themes: [satellites]
+
+# ---------- Conference papers and talks ----------
+
+- type: conference
+  year: 2026
+  title: "Land Cover Dynamics and Climate Variability Influences on Hydrological Balance of a Semi-arid Basin"
+  authors: ["Osman, Z.", "Gyamfi, C.", "Anim, O. S.", "Boakye, E.", "Anornu, G. K."]
+  venue: "5th International Conference on African Rivers, 6–11 July, 2026, Mohamed V University in Rabat, Morocco"
+  themes: [climate, catchments]
+
+- type: conference
+  year: 2026
+  title: "Artificial Intelligence Applications for Groundwater Level (GWL) Prediction in the Kwabre District, Ghana"
+  authors: ["Asamoah, K.", "Gyamfi, C.", "Anornu, G. K.", "Anim-Gyampo, M."]
+  venue: "IRAD 2026 International Conference, 25-27 February, 2026, WACWISA, University for Development Studies, Nyankpala Campus, Ghana"
+  themes: [groundwater]
+
+- type: conference
+  year: 2026
+  title: "Hydrological Response of Kulpawn River Basin to the Impact of Land use/land Changes and Climate Variability"
+  authors: ["Osman, Z.", "Gyamfi, C.", "Boakye, E.", "Anim, O. S."]
+  venue: "IRAD 2026 International Conference, 25-27 February, 2026, WACWISA, University for Development Studies, Nyankpala Campus, Ghana"
+  themes: [climate, catchments]
+
+- type: conference
+  year: 2025
+  title: "Piped Groundwater in Asante Juaben, Ashanti Region, Ghana"
+  authors: ["Gyampoh, J.", "Gyamfi, C.", "Egbi, C. D.", "Gyampoh, B. A."]
+  venue: "KNUST Research Week and Scientific Conference 2025, 10-14 November, 2025, KSB Auditorium Block C"
+  themes: [groundwater]
+
+- type: conference
+  year: 2025
+  title: "Effect of Rapid Urbanisation on Water Quality in the Keta Wetland: Insights from Heavy Metal Analysis"
+  authors: ["Adjei, A.", "Gyamfi, C.", "Egbi, C. D."]
+  venue: "KNUST Research Week and Scientific Conference 2025, 10-14 November, 2025, KSB Auditorium Block C"
+  themes: [quality]
+
+- type: conference
+  year: 2025
+  title: "Assessment of Water Quality for Irrigation in the Keta Wetland using Ionic Ratios and Irrigation Indices"
+  authors: ["Adjei, A.", "Gyamfi, C.", "Egbi, C. D."]
+  venue: "55th GhIE Annual General Meeting and Conference, March 25-28, 2025, Movenpick Ambassador Hotel, Accra, Ghana"
+  themes: [quality]
+
+- type: conference
+  year: 2025
+  title: "Effects of land cover changes on ecosystem services and functions in the Kulpawn River Basin of Ghana"
+  authors: ["Zakari, O.", "Gyamfi, C.", "Ofosu, S. A.", "Boakye, E.", "Anornu, G. K.", "Baatuuwie, B. N.", "Apafo, S. T."]
+  venue: "34th Biennial Conference of the Ghana Science Association, 23–25 September, 2025, Dr, Andani Andan Academic Board Chamber, University for Development Studies, Tamale, Ghana"
+  themes: [catchments]
+
+- type: conference
+  year: 2024
+  title: "Unlocking the secrets of groundwater in the Densu Ramsar site"
+  authors: ["Kusi-Afrakoma, Z.", "Laar, C.", "Abass, G.", "Gyamfi, C.", "Anornu, G. K."]
+  venue: "Water Africa and West Africa Building and Construction, 26-28 June 2024, Accra International Conference Centre, Accra, Ghana"
+  themes: [groundwater]
+
+- type: conference
+  year: 2024
+  title: "Integrated Water Resources Management in the Pra Basin: Opportunities, Challenges and Lessons Learned"
+  authors: ["Wiredu, B. A. D.", "Gyamfi, C.", "Anornu, G. K.", "Odai, S. N."]
+  venue: "Water Africa and West Africa Building and Construction, 26-28 June 2024, Accra International Conference Centre, Accra, Ghana"
+  themes: []
+
+- type: conference
+  year: 2024
+  title: "Integrated Water Resources Management in Ghana"
+  authors: ["Gyamfi, C."]
+  venue: "Eawag SANDEC KNUST ETH Seasonal School, Zurich Switzerland, 8-19 April, 2024, Eawag Aquatic Research Centre, Switzerland"
+  themes: []
+

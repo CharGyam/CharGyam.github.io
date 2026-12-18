@@ -1,0 +1,93 @@
+---
+layout: default
+title: Home
+# The big statement at the top of the home page
+headline: How are climate and land use changing the water in our rivers, aquifers and cities?
+intro: >-
+  The HUNE Lab at KNUST studies hydrology and water resources across urban and
+  natural landscapes: how climate change and land use change affect them, and
+  where and when those effects appear.
+# Optional picture beside the headline (put the file in assets/img/).
+# A photo of fieldwork or the lab works well here. Delete these lines for no picture.
+hero_image: hero.svg
+hero_alt: Schematic map of a river basin with its stream network, rain gauges and a rainfall grid
+hero_caption: A river basin seen as data. Rainfall varies cell by cell across the basin and from day to day, and all of it drains to one outlet.
+# The green strip near the bottom. Leave join_text blank to hide it.
+join_text: We welcome enquiries from prospective MSc, MPhil and PhD students.
+join_note: Email Dr. Gyamfi with your CV and the questions you would like to work on.
+---
+<section class="hero">
+  <div class="wrap hero-inner{% if page.hero_image %} has-figure{% endif %}">
+    <div class="hero-text">
+      <h1>{{ page.headline }}</h1>
+      <p class="lede">{{ page.intro }}</p>
+    </div>
+    {% if page.hero_image %}
+    <figure class="figure hero-figure">
+      <img src="{{ '/assets/img/' | append: page.hero_image | relative_url }}" alt="{{ page.hero_alt }}">
+      {% if page.hero_caption %}<figcaption>{{ page.hero_caption }}</figcaption>{% endif %}
+    </figure>
+    {% endif %}
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="band" aria-labelledby="h-research">
+    <h2 class="band-title" id="h-research">Research</h2>
+    <div class="band-body">
+      <ul class="themes">
+        {% for t in site.data.research %}
+        <li class="theme">
+          {% if t.image %}<img class="theme-thumb" src="{{ '/assets/img/research/' | append: t.image | relative_url }}" alt="" loading="lazy">{% endif %}
+          <div>
+            <h3><a href="{{ '/research/' | relative_url }}#{{ t.id }}">{{ t.title }}</a></h3>
+            <p>{{ t.summary }}</p>
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+
+  {% if site.data.news.size > 0 %}
+  <section class="band" aria-labelledby="h-news">
+    <h2 class="band-title" id="h-news">News</h2>
+    <div class="band-body">
+      <ol class="news">
+        {% assign news = site.data.news | sort: "date" | reverse %}
+        {% for n in news limit: 4 %}
+        <li>
+          <time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%B %Y" }}</time>
+          <div class="news-text">{{ n.text | markdownify }}</div>
+        </li>
+        {% endfor %}
+      </ol>
+      <p class="more"><a href="{{ '/news/' | relative_url }}">All news</a></p>
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="band" aria-labelledby="h-pubs">
+    <h2 class="band-title" id="h-pubs">Selected papers</h2>
+    <div class="band-body">
+      <ol class="pubs">
+        {% assign selected = site.data.publications | where: "selected", true %}
+        {% for p in selected %}{% include publication.html pub=p %}{% endfor %}
+      </ol>
+      {% assign journal_count = site.data.publications | where: "type", "journal" | size %}
+      <p class="more"><a href="{{ '/publications/' | relative_url }}">All {{ journal_count }} journal articles, plus chapters and conference papers</a></p>
+    </div>
+  </section>
+</div>
+
+{% if page.join_text and page.join_text != "" %}
+<section class="join-strip">
+  <div class="wrap join-inner">
+    <div>
+      <p class="join-title">{{ page.join_text }}</p>
+      {% if page.join_note %}<p class="join-note">{{ page.join_note }}</p>{% endif %}
+    </div>
+    <a class="button" href="mailto:{{ site.email }}">Email Dr. Gyamfi</a>
+  </div>
+</section>
+{% endif %}

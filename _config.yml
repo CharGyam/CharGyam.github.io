@@ -1,0 +1,90 @@
+# ---------------------------------------------------------------
+#  Lab website settings. Edit the values below, then commit.
+#  GitHub rebuilds the site automatically every time you push.
+# ---------------------------------------------------------------
+
+# Short name shown in the header and browser tab
+title: HUNE Lab
+# Full name, shown under the short name
+tagline: Hydrology of Urban and Natural Environment
+# Used by search engines and link previews
+description: >-
+  The Hydrology of Urban and Natural Environment (HUNE) Lab at KNUST studies
+  hydrology, water resources and the effects of climate change on them,
+  across space and time.
+
+university: Kwame Nkrumah University of Science and Technology
+university_short: KNUST
+department: Department of Civil Engineering
+university_url: https://www.knust.edu.gh
+
+email: charlesgyamfi@knust.edu.gh
+address: |
+  Department of Civil Engineering
+  Kwame Nkrumah University of Science and Technology
+  Kumasi, Ghana
+
+# Research profiles, shown in the footer and on the People page.
+# Delete a line to hide it, or add another in the same format.
+profiles:
+  - name: Google Scholar
+    url: https://scholar.google.com/citations?user=JgRCwQ8AAAAJ&hl=en
+  - name: ORCID
+    url: https://orcid.org/0000-0001-7193-4992
+  - name: Scopus
+    url: https://www.scopus.com/authid/detail.uri?authorId=57192191244
+  - name: ResearchGate
+    url: https://www.researchgate.net/profile/Charles-Gyamfi-5
+  - name: Academia.edu
+    url: https://knust.academia.edu/GyamfiCharles
+
+# Colours. accent must stay dark enough for white text to sit on top of it.
+accent: "#1F5A3D"
+cream: "#F6F1E3"
+
+# Order in which groups appear on the People page.
+# Every person in _data/people.yml needs a "group" that matches one of these.
+# Groups with nobody in them are hidden automatically.
+people_groups:
+  - Principal investigator
+  - Postdoctoral researchers
+  - PhD students
+  - MPhil and MSc students
+  - Undergraduate researchers
+  - Staff
+
+# ---------------------------------------------------------------
+#  Web address settings
+#  The site is set up for a repository named CharGyam.github.io,
+#  which GitHub serves at https://chargyam.github.io
+#  - Using a different repo name, e.g. "hune-lab"? Set baseurl: "/hune-lab"
+# ---------------------------------------------------------------
+url: "https://chargyam.github.io"
+baseurl: ""
+
+# Top navigation, in order.
+# The News page is ready but hidden until there is news: add items to
+# _data/news.yml, then add  - title: News / url: /news/  below.
+nav:
+  - title: Research
+    url: /research/
+  - title: People
+    url: /people/
+  - title: Publications
+    url: /publications/
+
+# ---------------------------------------------------------------
+#  Build settings. You shouldn't need to change these.
+# ---------------------------------------------------------------
+markdown: kramdown
+kramdown:
+  input: GFM
+permalink: pretty
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

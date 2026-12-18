@@ -1,0 +1,7 @@
+{% assign person = include.person %}
+{% if person.photo and person.photo != "" %}
+<img class="avatar" src="{{ '/assets/img/people/' | append: person.photo | relative_url }}" alt="" loading="lazy">
+{% else %}
+{% assign parts = person.name | split: " " %}
+<span class="avatar avatar-initials" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>
+{% endif %}

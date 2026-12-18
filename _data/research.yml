@@ -1,0 +1,99 @@
+# Research themes. They appear in this order on the home page and Research page.
+#   id        Short name used in the web address (no spaces). Papers in
+#             publications.yml are linked to a theme by listing this id.
+#   title     Theme name
+#   summary   One or two sentences for the home page
+#   body      Longer description for the Research page (Markdown allowed)
+#   image     File in assets/img/research/ (optional)
+#   caption   Text under the image on the Research page
+
+- id: climate
+  title: Climate change and hydrological extremes
+  summary: >-
+    How will rainfall, droughts and floods change in West Africa's river
+    basins? We test regional climate models against observations and use them
+    to project future extremes.
+  image: climate.svg
+  caption: Schematic. We compare simulated and observed rainfall, then look at how extremes shift in future climate scenarios.
+  body: |
+    Water planning in West Africa depends on knowing how rainfall will behave
+    in a warmer climate. We evaluate how well regional climate models, such as
+    the CORDEX Africa ensemble, reproduce observed rainfall in basins like
+    the Volta and the Pra. We then use the most reliable models to project
+    changes in precipitation extremes under different emissions scenarios.
+
+    We also study drought: how meteorological and hydrological droughts
+    develop and evolve over time, using standardised drought indices and
+    wavelet analysis of long records.
+
+- id: catchments
+  title: Land use change and catchment response
+  summary: >-
+    Farming, mining and cities change how water moves through a landscape. We
+    model what land use change does to river flow, sediment and flooding.
+  image: catchments.svg
+  caption: Schematic. The same catchment under two land covers produces different flows at its outlet.
+  body: |
+    When forest becomes farmland, mine pits or paved city streets, less water
+    soaks into the ground and more of it runs off, carrying sediment with it.
+    We map land use change from satellite imagery and feed it into
+    hydrological models such as SWAT to see how water balance, streamflow and
+    sediment yield respond, from the Olifants Basin in South Africa to the
+    Pra, Black Volta, White Volta and Kulpawn basins in Ghana.
+
+    In cities, we study flood control. In Accra's Odaw River Basin, we
+    assessed how retention basins reduce flood peaks downstream. We also
+    assess catchments for small hydropower potential and reservoir
+    sedimentation.
+
+- id: groundwater
+  title: Groundwater recharge, vulnerability and quality
+  summary: >-
+    Groundwater is a main source of drinking water for many communities. We
+    estimate where aquifers are recharged, and how exposed they are to pollution.
+  image: groundwater.svg
+  caption: Schematic. Rain recharges the aquifer that wells draw on, and pollutants can travel the same path.
+  body: |
+    We estimate groundwater recharge with hydrological models, GIS and remote
+    sensing, and more recently with machine learning combined with expert
+    weighting (AHP). We map how vulnerable aquifers are to contamination as
+    climate and land use change, and we identify suitable sites for managed
+    aquifer recharge.
+
+    Hydrochemistry and stable isotopes help us trace where groundwater comes
+    from, how its chemistry evolves, and where pollution such as nitrate
+    originates. Our groundwater work spans Ghana, Côte d'Ivoire, Liberia and
+    Nigeria.
+
+- id: quality
+  title: Water quality of rivers, lakes and wetlands
+  summary: >-
+    From Lake Bosomtwe to the Keta wetland, we track how land use and urban
+    growth affect the quality of surface water and the life it supports.
+  image: quality.svg
+  caption: Schematic. Samples taken along a river show how water quality changes downstream of different land uses.
+  body: |
+    We measure and model water quality across Ghana's rivers, lakes and
+    Ramsar wetlands, and use multivariate statistics and water quality
+    indices to find the main sources of pollution. We assess whether water is
+    fit for drinking and irrigation, and how reservoirs and wetlands are
+    responding to pressure from their catchments.
+
+- id: satellites
+  title: Satellite data and spatiotemporal analysis
+  summary: >-
+    Many African basins have few rain gauges or river stations. We test how
+    far satellite data can fill the gap, and map hydrological change across
+    space and time.
+  image: satellites.svg
+  caption: Schematic. Gridded satellite estimates fill in between sparse ground stations.
+  body: |
+    Satellite rainfall products, radar altimetry and satellite soil moisture
+    offer continuous coverage where ground networks are sparse. We evaluate
+    these products against gauge and field measurements in the Black Volta,
+    White Volta and other basins, and test how well they drive streamflow
+    models.
+
+    We use the same spatial tools, including GIS, remote sensing and
+    spatial statistics, to map evapotranspiration, water quality, aquatic weeds
+    and soil properties, and to follow how they change through time.

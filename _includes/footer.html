@@ -1,0 +1,20 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="footer-name">{{ site.title }}</p>
+      <p>{{ site.tagline }}</p>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    </div>
+    <address>
+      {{ site.address | newline_to_br }}
+    </address>
+    {% if site.profiles.size > 0 %}
+    <div>
+      <p class="footer-label">Research profiles</p>
+      <ul class="footer-links">
+        {% for item in site.profiles %}<li><a href="{{ item.url }}">{{ item.name }}</a></li>{% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+  </div>
+</footer>
