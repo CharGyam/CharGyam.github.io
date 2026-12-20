@@ -1,0 +1,80 @@
+---
+layout: page
+title: Research dissemination gallery
+permalink: /gallery/
+intro: >-
+  Conferences, seminars and outreach events where members of the lab have
+  shared their research. Select a photo to see it larger.
+---
+<ul class="gallery">
+  {% for g in site.data.gallery %}
+  {% assign full = '/assets/img/gallery/' | append: g.image | relative_url %}
+  {% if g.thumb and g.thumb != "" %}{% assign small = '/assets/img/gallery/' | append: g.thumb | relative_url %}{% else %}{% assign small = full %}{% endif %}
+  {% capture details %}{% if g.event and g.event != "" %}{{ g.event }}{% endif %}{% if g.date and g.date != "" %}{% if g.event and g.event != "" %}, {% endif %}{{ g.date }}{% endif %}{% endcapture %}
+  <li class="gallery-item">
+    <figure>
+      <a class="gallery-link" href="{{ full }}" data-caption="{{ g.caption | escape }}" data-details="{{ details | strip | escape }}">
+        <img src="{{ small }}" alt="{{ g.caption | escape }}" loading="lazy">
+      </a>
+      <figcaption>
+        {{ g.caption }}
+        {% assign d = details | strip %}{% if d != "" %}<span class="gallery-details">{{ d }}</span>{% endif %}
+      </figcaption>
+    </figure>
+  </li>
+  {% endfor %}
+</ul>
+
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+  <div class="lightbox-inner">
+    <img id="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"><span id="lightbox-caption"></span> <span class="gallery-details" id="lightbox-details"></span></p>
+    <div class="lightbox-controls">
+      <button type="button" id="lightbox-prev">Previous</button>
+      <span id="lightbox-count"></span>
+      <button type="button" id="lightbox-next">Next</button>
+      <button type="button" id="lightbox-close">Close</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+  // Opens a photo larger when it is selected. Without JavaScript, the link
+  // simply opens the full-size image.
+  (function () {
+    var box = document.getElementById("lightbox");
+    if (!box || typeof box.showModal !== "function") return;
+    var links = Array.prototype.slice.call(document.querySelectorAll(".gallery-link"));
+    var img = document.getElementById("lightbox-img");
+    var cap = document.getElementById("lightbox-caption");
+    var det = document.getElementById("lightbox-details");
+    var count = document.getElementById("lightbox-count");
+    var current = 0;
+
+    function show(i) {
+      current = (i + links.length) % links.length;
+      var a = links[current];
+      img.src = a.getAttribute("href");
+      img.alt = a.dataset.caption;
+      cap.textContent = a.dataset.caption;
+      det.textContent = a.dataset.details;
+      count.textContent = (current + 1) + " of " + links.length;
+    }
+
+    links.forEach(function (a, i) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        show(i);
+        box.showModal();
+      });
+    });
+    document.getElementById("lightbox-prev").addEventListener("click", function () { show(current - 1); });
+    document.getElementById("lightbox-next").addEventListener("click", function () { show(current + 1); });
+    document.getElementById("lightbox-close").addEventListener("click", function () { box.close(); });
+    box.addEventListener("click", function (e) { if (e.target === box) box.close(); });
+    box.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") show(current - 1);
+      if (e.key === "ArrowRight") show(current + 1);
+    });
+  })();
+</script>

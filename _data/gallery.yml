@@ -1,0 +1,71 @@
+# Photos for the Research dissemination gallery, shown in this order.
+#
+#   image     File in assets/img/gallery/ (the full-size photo, about 1600 px)
+#   thumb     Smaller copy shown in the grid (about 720 px). Optional: if you
+#             leave it out, the full-size image is used.
+#   caption   One line saying what is happening
+#   event     Name of the conference, seminar or outreach event (optional)
+#   date      e.g. "November 2025" (optional)
+#
+# To add a photo: upload it to assets/img/gallery/, then copy an entry below,
+# paste it at the top (newest first) and edit it.
+
+- image: event-01.jpg
+  thumb: event-01-thumb.jpg
+  caption: Lab members at a research conference
+  event: ""
+  date: ""
+
+- image: event-02.jpg
+  thumb: event-02-thumb.jpg
+  caption: Discussing research during a poster session
+  event: ""
+  date: ""
+
+- image: event-03.jpg
+  thumb: event-03-thumb.jpg
+  caption: Lab members with their poster
+  event: ""
+  date: ""
+
+- image: event-04.jpg
+  thumb: event-04-thumb.jpg
+  caption: Presenting a research poster
+  event: ""
+  date: ""
+
+- image: event-05.jpg
+  thumb: event-05-thumb.jpg
+  caption: Lab members at the conference
+  event: Annual Science Conference, KNUST College of Science
+  date: ""
+
+- image: event-06.jpg
+  thumb: event-06-thumb.jpg
+  caption: Speaking at a seminar
+  event: ""
+  date: ""
+
+- image: event-07.jpg
+  thumb: event-07-thumb.jpg
+  caption: Group photo at the conference
+  event: Annual Science Conference, KNUST College of Science
+  date: ""
+
+- image: event-08.jpg
+  thumb: event-08-thumb.jpg
+  caption: Receiving certificates at a pan-African symposium
+  event: ""
+  date: ""
+
+- image: event-09.jpg
+  thumb: event-09-thumb.jpg
+  caption: Discussions at a water exhibition stand
+  event: ""
+  date: ""
+
+- image: event-10.jpg
+  thumb: event-10-thumb.jpg
+  caption: Group photo at the exhibition
+  event: ""
+  date: ""

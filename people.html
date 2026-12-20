@@ -6,6 +6,16 @@ permalink: /people/
 {% assign current = site.data.people | where_exp: "p", "p.alumni != true" %}
 {% assign alumni = site.data.people | where: "alumni", true %}
 
+<nav class="jump" aria-label="Groups">
+  <ul>
+    {% for g in site.people_groups %}
+    {% assign n = current | where: "group", g | size %}
+    {% if n > 0 %}<li><a href="#g-{{ forloop.index }}">{{ g }}{% unless forloop.first %} ({{ n }}){% endunless %}</a></li>{% endif %}
+    {% endfor %}
+    {% if alumni.size > 0 %}<li><a href="#g-alumni">Former members</a></li>{% endif %}
+  </ul>
+</nav>
+
 {% for g in site.people_groups %}
   {% assign members = current | where: "group", g %}
   {% if members.size > 0 %}
@@ -49,6 +59,13 @@ permalink: /people/
             <h3>{% if person.website and person.website != "" %}<a href="{{ person.website }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</h3>
             <p class="person-title">{{ person.title }}</p>
             {% if person.bio %}{{ person.bio | markdownify }}{% elsif person.interests %}<p>{{ person.interests }}</p>{% endif %}
+            {% if person.research_title or person.research %}
+            <div class="member-research">
+              <p class="research-label">Current research</p>
+              {% if person.research_title %}<p class="research-title">{{ person.research_title }}</p>{% endif %}
+              {% if person.research %}{{ person.research | markdownify }}{% endif %}
+            </div>
+            {% endif %}
             {% if person.email %}<p class="member-contact"><a href="mailto:{{ person.email }}">{{ person.email }}</a></p>{% endif %}
           </div>
         </li>

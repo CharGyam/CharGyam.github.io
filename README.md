@@ -48,6 +48,7 @@ in about a minute.
 | Big headline, intro and picture on the home page | top of `index.html`      |
 | Lab members and alumni                         | `_data/people.yml`         |
 | Publications                                   | `_data/publications.yml`   |
+| Gallery photos and captions                    | `_data/gallery.yml`        |
 | News items (then add News to `nav` in `_config.yml`) | `_data/news.yml` |
 | Research themes                                | `_data/research.yml`       |
 | Green "enquiries" strip on the home page        | top of `index.html`        |
@@ -70,6 +71,14 @@ contains a colon (`:`) inside quotes.
   line to have no picture.
 
 Keep images under about 500 KB so the site loads quickly.
+
+### Gallery
+
+Upload event photos to `assets/img/gallery/`, then add an entry to
+`_data/gallery.yml` with the file name and a caption. Add the event name and
+date when you know them. Photos straight from a phone can be large: resize them
+to about 1600 pixels on the long side first (most phones and computers can do
+this when exporting or sharing).
 
 ### Papers
 

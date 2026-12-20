@@ -1,8 +1,9 @@
 # Publications. The site groups them by type, then by year (newest first).
 #
-#   type      journal, chapter or conference
 #   title, authors, venue, year   required
+#   type      journal, chapter, conference or submitted
 #   doi       full https://doi.org/... link (optional)
+#   url       link to the paper's page when there is no DOI (optional)
 #   pdf, code, data               optional links
 #   themes    which research themes the paper belongs to; these ids come from
 #             _data/research.yml. The Research page lists a theme's newest papers.
@@ -10,6 +11,25 @@
 #
 # "Gyamfi, C." is shown in bold because it matches pub_name in people.yml.
 # To add a paper, copy an entry, paste it at the top of its section and edit it.
+# When a submitted manuscript is accepted, change its type to journal and add
+# its authors, venue, year and DOI.
+
+# ---------- Submitted manuscripts ----------
+
+- type: submitted
+  title: "Remote Sensing-Based Assessment of Soil Water Balance and Potential Groundwater Recharge in Peri-Urban Agricultural Landscapes of Kumasi, Ghana"
+  venue: "Journal of Hydrology and Climate Change"
+  themes: [groundwater, satellites]
+
+- type: submitted
+  title: "Post-peak flood recession and cropland drainage after Bagre Dam spillage in the White Volta floodplain of northern Ghana"
+  venue: "Journal of Hydrology"
+  themes: [catchments, satellites]
+
+- type: submitted
+  title: "Reliability of Water Observations from Space for Reservoir Monitoring in Data Scarce Regions"
+  venue: "International Journal of Applied Earth Observation and Geoinformation"
+  themes: [satellites]
 
 # ---------- Journal articles ----------
 
@@ -106,6 +126,7 @@
   title: "Sediment transport dynamics in a semi-arid reservoir environment: A case study of the Weija dam"
   authors: ["Appiah, G.", "Gyamfi, C.", "Fynn, O. F.", "Opoku, E. K.", "Anyemedu, F. O. K.", "Turkson, J."]
   venue: "Science and Development, 9(1), 130-147"
+  url: https://journals.ug.edu.gh/index.php/sdj/issue/view/217
   themes: [catchments]
 
 - type: journal
@@ -243,6 +264,7 @@
   title: "Modelling the recent variations of water balance components and water availability within the Senegal River basin: using WEAP21 model"
   authors: ["Thiam, M.", "Adjei, K. A.", "Niang, A.", "Gyamfi, C.", "Odai, S. N.", "Kane, A."]
   venue: "Modelling Earth Systems and Environment, 8(4), 4517-4528"
+  doi: https://doi.org/10.1007/s40808-022-01420-8
   themes: [catchments]
 
 - type: journal
@@ -426,6 +448,7 @@
   title: "Mapping potential areas in the upper west region of Ghana for the implementation of agricultural water management interventions: GIS and remote sensing approach"
   authors: ["Diabene, P. Y.", "Gyamfi, C.", "Odai, S. N.", "Annor, F. O."]
   venue: "International Journal of Development and Sustainability, 3(11), 2059–2076"
+  url: https://isdsnet.com/ijds-v3n11-1.pdf
   themes: [satellites]
 
 - type: journal
@@ -439,8 +462,9 @@
 - type: journal
   year: 2013
   title: "Conflict prevention and resolution mechanisms in water resources management: A perspective from the Black Volta Basin- Ghana"
-  authors: ["Gyamfi, C.", "Odai, S. N.", "Anornu, G. K.", "Annor, F. O."]
+  authors: ["Gyamfi, C.", "Diabene, P. Y.", "Odai, S. N.", "Anornu, G. K.", "Annor, F. O."]
   venue: "International Journal of Development and Sustainability, 2 (2), 1346-1356"
+  url: https://isdsnet.com/ijds-v2n2-67.pdf
   themes: []
 
 # ---------- Book chapters ----------

@@ -47,9 +47,10 @@ cream: "#F6F1E3"
 # Groups with nobody in them are hidden automatically.
 people_groups:
   - Principal investigator
-  - Postdoctoral researchers
   - PhD students
-  - MPhil and MSc students
+  - MPhil students
+  - MSc students
+  - Postdoctoral researchers
   - Undergraduate researchers
   - Staff
 
@@ -72,6 +73,8 @@ nav:
     url: /people/
   - title: Publications
     url: /publications/
+  - title: Gallery
+    url: /gallery/
 
 # ---------------------------------------------------------------
 #  Build settings. You shouldn't need to change these.

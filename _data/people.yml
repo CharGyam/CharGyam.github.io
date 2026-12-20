@@ -7,6 +7,8 @@
 #   photo      File in assets/img/people/ (optional; initials are shown if missing)
 #   interests  One short line (shown when there is no bio)
 #   bio        A short paragraph about the person (Markdown allowed)
+#   research_title   Title of their thesis or current project (optional)
+#   research   A short paragraph about their current research (optional)
 #   email, website   Optional
 #   alumni     true for former members (listed at the bottom of the People page)
 #   now        For alumni: where they went next
@@ -18,10 +20,15 @@
 # - name: Ama Mensah
 #   pub_name: "Mensah, A."
 #   group: PhD students
-#   title: PhD student (2024–)
+#   title: PhD student
 #   photo: ama-mensah.jpg
 #   bio: >-
 #     Ama is a hydrologist working on flood modelling in urban catchments.
+#   research_title: Flood risk in Kumasi's urban catchments
+#   research: >-
+#     Her research models how urban growth changes flood peaks in Kumasi.
+#
+# Within each group, people appear in the order they are listed here.
 
 - name: Charles Gyamfi, PhD
   pub_name: "Gyamfi, C."
@@ -49,17 +56,133 @@
     - degree: BSc in Civil Engineering
       institution: Kwame Nkrumah University of Science and Technology, Kumasi, Ghana
 
+# ---------- PhD students ----------
+
+- name: John Kwame Tawiah
+  pub_name: "Tawiah, J. K."
+  group: PhD students
+  title: PhD student, Water Resources Management
+  photo: john-kwame-tawiah.jpg
+  bio: >-
+    John Kwame Tawiah is a water resources engineer and lecturer at Ho
+    Technical University, Ghana. He is pursuing a PhD in Water Resources
+    Management at KNUST, where he earned a BSc in Geological Engineering and
+    an MSc in Water Resources Engineering and Management.
+  research_title: Urban water security under climate change and anthropogenic pressures
+  research: >-
+    John's PhD investigates how climate-driven flooding, land use and land
+    cover change, and rising urban water demand affect the Weija water supply
+    system. He will integrate satellite imagery with hydrological data to
+    assess the system's reliability, resilience and vulnerability.
+
+# ---------- MPhil students ----------
+
 - name: Kelvin Darko Agyei
   pub_name: "Agyei, K. D."
-  group: MPhil and MSc students
+  group: MPhil students
   title: MPhil student
   photo: kelvin-darko-agyei.jpg
   bio: >-
     Kelvin Darko Agyei is a hydrologist from Ghana interested in water balance
     modeling, groundwater recharge and flood forecasting in data-scarce
-    basins. As an MPhil student in the lab, he combined a soil water balance model with
-    satellite data to show that raising irrigation efficiency in the
+    basins, and in applying these tools to the hydrology of early Mars. He has
+    been part of the lab since 2025.
+  research: >-
+    As an MPhil student in the lab, he combined a soil water balance model
+    with satellite data to show that raising irrigation efficiency in the
     peri-urban Wiwi sub-basin can turn groundwater recharge negative. He also
     developed a hybrid machine-learning model that captured extreme inflows
     to the Akosombo reservoir and mapped how climate change will shift
-    rice-growing areas in Ghana. He has been part of the lab since 2025.
+    rice-growing areas in Ghana.
+
+- name: Lilly Christine Annan
+  pub_name: "Annan, L. C."
+  group: MPhil students
+  title: MPhil student, Water Resources Engineering and Management
+  photo: lilly-christine-annan.jpg
+  bio: >-
+    Lilly is an MPhil student in Water Resources Engineering and Management at
+    the Regional Water and Environmental Sanitation Centre Kumasi (RWESCK),
+    KNUST, with an undergraduate background in Natural Resources Management.
+    Her research interests include water resources, geospatial analysis,
+    climate and environmental conservation.
+  research_title: Evolution and propagation of meteorological and hydrological drought in the Densu basin, Ghana
+  research: >-
+    Her study characterises hydroclimatic variability and meteorological and
+    streamflow droughts using standardised indices, run theory and wavelet
+    analysis, and examines how drought propagates and how it may develop in
+    future. It shows how rainfall deficits translate into streamflow drought,
+    to strengthen drought monitoring, early warning, water resources
+    management, and climate and urban resilience.
+
+- name: Mario Kugre Danban
+  pub_name: "Danban, M. K."
+  group: MPhil students
+  title: MPhil student, Water Resources Engineering and Management
+  photo: mario-kugre-danban.jpg
+  bio: >-
+    Mario Kugre Danban is a Senior Technical Officer at the CSIR–Water
+    Research Institute and an MPhil student in Water Resources Engineering and
+    Management at KNUST, with a BTech in Civil Engineering. His work covers
+    hydrological field measurements, hydrodynamic modelling, remote sensing
+    and climate change impact assessment, with a focus on coastal systems.
+  research_title: Hydrological Changes and Vulnerabilities of Ghana's Coastline under Climate Change
+  research: >-
+    His research studies shoreline change, the response of the coast to
+    climate scenarios simulated with Delft3D-FLOW, and household
+    vulnerability along the Ada–Aflao coast. It addresses the lack of
+    integrated evidence needed to plan adaptation to coastal erosion and
+    flooding.
+
+- name: Keli Mawutor Djokoto
+  pub_name: "Djokoto, K. M."
+  group: MPhil students
+  title: MPhil student, Water Resources and Management
+  photo: keli-mawutor-djokoto.jpg
+  bio: >-
+    Keli is an MPhil researcher in Water Resources and Management, and a
+    passionate but heartbroken Manchester United fan. His interests centre on
+    remote sensing, hydrological modelling and GIS for water resources
+    management.
+  research: >-
+    Keli's current research applies remote sensing and GIS to assess the
+    condition of reservoirs, providing an alternative to in-situ measurements
+    and supporting better-informed decisions.
+
+- name: Magdalene Sackey
+  pub_name: "Sackey, M."
+  group: MPhil students
+  title: MPhil student
+  photo: magdalene-sackey.jpg
+  bio: >-
+    Magdalene Sackey is an ecohydrologist and geospatial researcher using
+    remote sensing, GIS and hydrological modelling to understand how floods,
+    land use change and human activities affect natural ecosystems and food
+    security. She is passionate about turning satellite and real-time data
+    into practical solutions for sustainable water and land management.
+  research_title: Hydrological Dynamics of Bagre Dam-Induced Flooding and Livelihood Exposure in the White Volta Catchment
+  research: >-
+    Spillage from Burkina Faso's Bagre Dam regularly floods farmland in
+    northern Ghana. Using satellite mapping and hydrological data, her study
+    tracks how floodwaters recede and which croplands and livelihoods are most
+    exposed, to support early warning.
+
+# ---------- MSc students ----------
+
+- name: Samuel Taku Anania
+  pub_name: "Anania, S. T."
+  group: MSc students
+  title: MSc student, Water Resources Engineering and Management
+  photo: samuel-taku-anania.jpg
+  bio: >-
+    Samuel Taku Anania is an MSc student in Water Resources Engineering and
+    Management at RWESCK, KNUST. He holds a BSc in Chemistry from KNUST and
+    works with the Water Resources Commission of Ghana as a Water Quality
+    Officer and Chemist.
+  research_title: Hydrogeochemical assessment of groundwater contamination from artisanal small-scale mining in the Offin River Basin, Ghana
+  research: >-
+    His study examines groundwater contamination from artisanal small-scale
+    (galamsey) mining at Dunkwa-on-Offin. By comparing mining-affected and
+    control wells, and assessing groundwater chemistry, hydrogeochemical
+    facies, pollution indices and health risk, it shows whether mining
+    threatens the drinking water that communities depend on.

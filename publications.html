@@ -6,21 +6,35 @@ permalink: /publications/
 {% assign journals = site.data.publications | where: "type", "journal" %}
 {% assign chapters = site.data.publications | where: "type", "chapter" %}
 {% assign talks = site.data.publications | where: "type", "conference" %}
+{% assign submitted = site.data.publications | where: "type", "submitted" %}
 
 <div class="pubs-intro">
-  <p>Lab members are shown in bold. Titles link to the published paper where a DOI is available.
+  <p>Lab members are shown in bold. Titles link to the published paper where a link is available.
   {% for item in site.profiles %}{% if item.name == "Google Scholar" %}The most up-to-date list is on <a href="{{ item.url }}">Google Scholar</a>.{% endif %}{% endfor %}</p>
   <div class="theme-filter" id="theme-filter" hidden>
     <p><span id="theme-filter-text"></span> <a href="{{ '/publications/' | relative_url }}">Show all publications</a></p>
   </div>
   <nav class="jump" aria-label="Publication types">
     <ul>
+      {% if submitted.size > 0 %}<li><a href="#submitted">Submitted ({{ submitted.size }})</a></li>{% endif %}
       {% if journals.size > 0 %}<li><a href="#journal">Journal articles ({{ journals.size }})</a></li>{% endif %}
       {% if chapters.size > 0 %}<li><a href="#chapter">Book chapters ({{ chapters.size }})</a></li>{% endif %}
       {% if talks.size > 0 %}<li><a href="#conference">Conference papers ({{ talks.size }})</a></li>{% endif %}
     </ul>
   </nav>
 </div>
+
+{% if submitted.size > 0 %}
+<section class="pub-type" id="submitted" aria-labelledby="h-submitted">
+  <h2 class="type-title" id="h-submitted">Submitted manuscripts</h2>
+  <div class="year-group">
+    <h3 class="year">Under review</h3>
+    <ol class="pubs">
+      {% for p in submitted %}{% include publication.html pub=p %}{% endfor %}
+    </ol>
+  </div>
+</section>
+{% endif %}
 
 {% if journals.size > 0 %}
 <section class="pub-type" id="journal" aria-labelledby="h-journal">

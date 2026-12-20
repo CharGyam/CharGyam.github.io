@@ -6,8 +6,9 @@
 {% assign lab_names = site.data.people | map: "pub_name" | join: "|" | prepend: "|" | append: "|" %}
 <li class="pub"{% if p.themes %} data-themes="{{ p.themes | join: ' ' }}"{% endif %}>
   <p class="pub-title">
-    {% if p.doi and p.doi != "" %}<a href="{{ p.doi }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}
+    {% if p.doi and p.doi != "" %}<a href="{{ p.doi }}">{{ p.title }}</a>{% elsif p.url and p.url != "" %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}
   </p>
+  {% if p.authors and p.authors.size > 0 %}
   <p class="pub-authors">
     {%- for a in p.authors -%}
       {%- capture key -%}|{{ a }}|{%- endcapture -%}
@@ -15,7 +16,12 @@
       {%- unless forloop.last %}, {% endunless -%}
     {%- endfor -%}
   </p>
+  {% endif %}
+  {% if p.type == "submitted" %}
+  <p class="pub-venue">Submitted to <cite>{{ p.venue }}</cite></p>
+  {% else %}
   <p class="pub-venue"><cite>{{ p.venue }}</cite>, {{ p.year }}</p>
+  {% endif %}
   {%- capture links -%}
     {%- if p.pdf and p.pdf != "" -%}<li><a href="{{ p.pdf | relative_url }}">PDF</a></li>{%- endif -%}
     {%- if p.code and p.code != "" -%}<li><a href="{{ p.code }}">Code</a></li>{%- endif -%}
