@@ -3,7 +3,7 @@
   Lab members (pub_name in people.yml) are shown in bold.
 {% endcomment %}
 {% assign p = include.pub %}
-{% assign lab_names = site.data.people | map: "pub_name" | join: "|" | prepend: "|" | append: "|" %}
+{% assign lab_names = site.data.people | map: "pub_name" | join: "|" | prepend: "|" | append: "|" | append: site.data.about.pub_name | append: "|" %}
 <li class="pub"{% if p.themes %} data-themes="{{ p.themes | join: ' ' }}"{% endif %}>
   <p class="pub-title">
     {% if p.doi and p.doi != "" %}<a href="{{ p.doi }}">{{ p.title }}</a>{% elsif p.url and p.url != "" %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}

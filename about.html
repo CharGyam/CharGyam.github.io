@@ -1,0 +1,78 @@
+---
+layout: default
+title: About me
+permalink: /about/
+---
+{% assign me = site.data.about %}
+<div class="wrap page about">
+  <header class="about-head">
+    {% if me.photo and me.photo != "" %}
+    <img class="avatar about-photo" src="{{ '/assets/img/people/' | append: me.photo | relative_url }}" alt="Portrait of {{ me.name }}">
+    {% endif %}
+    <div>
+      <h1>{{ me.name }}</h1>
+      <p class="about-title">{{ me.title }}</p>
+      <ul class="person-contact">
+        {% if me.email %}<li><a href="mailto:{{ me.email }}">{{ me.email }}</a></li>{% endif %}
+        {% for item in site.profiles %}<li><a href="{{ item.url }}">{{ item.name }}</a></li>{% endfor %}
+      </ul>
+    </div>
+  </header>
+
+  <section class="band" aria-labelledby="h-bio">
+    <h2 class="band-title" id="h-bio">Biography</h2>
+    <div class="band-body about-bio">{{ me.bio | markdownify }}</div>
+  </section>
+
+  {% if me.positions %}
+  <section class="band" aria-labelledby="h-ranks">
+    <h2 class="band-title" id="h-ranks">Academic ranks</h2>
+    <div class="band-body">
+      <ul class="timeline">
+        {% for p in me.positions %}
+        <li>
+          <span class="timeline-dates">{{ p.dates }}</span>
+          <span class="timeline-role">{{ p.role }}</span>
+          <span class="edu-detail">{{ p.place }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+  {% endif %}
+
+  {% if me.courses %}
+  <section class="band" aria-labelledby="h-courses">
+    <h2 class="band-title" id="h-courses">Courses taught</h2>
+    <div class="band-body">
+      <ul class="courses">
+        {% for c in me.courses %}<li>{{ c }}</li>{% endfor %}
+      </ul>
+    </div>
+  </section>
+  {% endif %}
+
+  {% if me.education %}
+  <section class="band" aria-labelledby="h-edu">
+    <h2 class="band-title" id="h-edu">Education</h2>
+    <div class="band-body">
+      <ul class="education">
+        {% for e in me.education %}
+        <li>
+          <span class="edu-degree">{{ e.degree }}</span>
+          <span class="edu-detail">{{ e.institution }}{% if e.years %}, {{ e.years }}{% endif %}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="band" aria-labelledby="h-pubs">
+    <h2 class="band-title" id="h-pubs">Publications</h2>
+    <div class="band-body">
+      {% assign journal_count = site.data.publications | where: "type", "journal" | size %}
+      <p>{{ journal_count }} journal articles, plus book chapters, conference papers and submitted manuscripts. <a href="{{ '/publications/' | relative_url }}">See the full list</a>.</p>
+    </div>
+  </section>
+</div>

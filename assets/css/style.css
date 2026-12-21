@@ -267,7 +267,7 @@ p { margin: 0 0 1em; }
   padding-top: .2rem;
 }
 
-.avatar { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; background: var(--accent-tint); }
+.avatar { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; background: var(--accent-tint); border: 1px solid var(--rule); }
 .avatar-initials {
   display: grid; place-items: center;
   font-family: var(--serif); font-weight: 600; font-size: 2.4rem; color: var(--accent);
@@ -305,7 +305,7 @@ p { margin: 0 0 1em; }
 
 /* Members (everyone except the principal investigator) */
 .members { list-style: none; margin: 0; padding: 0; display: grid; gap: 2.25rem; }
-.member { display: grid; grid-template-columns: 14rem 1fr; gap: 2.5rem; align-items: start; }
+.member { display: grid; grid-template-columns: 10rem 1fr; gap: 2rem; align-items: start; }
 .member .avatar { width: 10rem; }
 .member-text { max-width: 44rem; }
 .member h3 { font-size: 1.3rem; font-weight: 600; }
@@ -316,6 +316,37 @@ p { margin: 0 0 1em; }
 .research-label { font-size: .85rem; font-weight: 600; color: var(--accent); margin-bottom: .2rem !important; }
 .research-title { font-weight: 600; font-style: italic; line-height: 1.45; }
 .people-group { scroll-margin-top: 1rem; }
+
+/* About page */
+.about-head {
+  display: grid; grid-template-columns: 12rem 1fr; gap: 2.5rem; align-items: center;
+  padding-block: 3rem 2.5rem;
+}
+.about-photo { width: 12rem; }
+.about-head h1 { font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 600; letter-spacing: -0.01em; }
+.about-title { font-size: 1.15rem; color: var(--muted); margin: .4rem 0 0; }
+.about-head .person-contact { margin-top: 1.25rem; }
+.about .band { padding-block: 2.25rem; }
+.about-bio p { max-width: 40rem; }
+
+.timeline { list-style: none; margin: 0; padding: 0; }
+.timeline li {
+  display: grid; grid-template-columns: 13rem 1fr; gap: .1rem 1.5rem;
+  padding-block: .7rem; border-top: 1px solid var(--rule);
+}
+.timeline li:last-child { border-bottom: 1px solid var(--rule); }
+.timeline-dates { grid-row: span 2; font-size: .9rem; color: var(--muted); padding-top: .15rem; }
+.timeline-role { font-weight: 600; }
+
+.courses {
+  list-style: none; margin: 0; padding: 0;
+  columns: 2 16rem; column-gap: 2.5rem;
+}
+.courses li { break-inside: avoid; padding: .45rem 0 .45rem 1rem; border-bottom: 1px solid var(--rule); position: relative; }
+.courses li::before {
+  content: ""; position: absolute; left: 0; top: 1.05rem;
+  width: .4rem; height: .4rem; border-radius: 50%; background: var(--accent-soft);
+}
 
 /* Gallery page */
 .gallery {
@@ -388,6 +419,10 @@ p { margin: 0 0 1em; }
   .pi { grid-template-columns: 1fr; }
   .pi .avatar { width: 9rem; }
   .member { grid-template-columns: 1fr; gap: 1rem; }
+  .about-head { grid-template-columns: 1fr; gap: 1.25rem; padding-top: 2rem; }
+  .about-photo { width: 9rem; }
+  .timeline li { grid-template-columns: 1fr; }
+  .timeline-dates { grid-row: auto; }
   .member .avatar { width: 8rem; }
   .people-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem 1rem; }
   .person .avatar { width: 100%; }

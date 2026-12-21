@@ -10,7 +10,7 @@ permalink: /people/
   <ul>
     {% for g in site.people_groups %}
     {% assign n = current | where: "group", g | size %}
-    {% if n > 0 %}<li><a href="#g-{{ forloop.index }}">{{ g }}{% unless forloop.first %} ({{ n }}){% endunless %}</a></li>{% endif %}
+    {% if n > 0 %}<li><a href="#g-{{ forloop.index }}">{{ g }} ({{ n }})</a></li>{% endif %}
     {% endfor %}
     {% if alumni.size > 0 %}<li><a href="#g-alumni">Former members</a></li>{% endif %}
   </ul>
@@ -21,36 +21,6 @@ permalink: /people/
   {% if members.size > 0 %}
   <section class="people-group" aria-labelledby="g-{{ forloop.index }}">
     <h2 id="g-{{ forloop.index }}">{{ g }}</h2>
-    {% if g == site.people_groups.first %}
-      <div>
-      {% for person in members %}
-      <article class="pi">
-        {% include avatar.html person=person %}
-        <div class="pi-text">
-          <h3>{{ person.name }}</h3>
-          <p class="person-title">{{ person.title }}</p>
-          {{ person.bio | markdownify }}
-          {% if person.education %}
-          <h4>Education</h4>
-          <ul class="education">
-            {% for e in person.education %}
-            <li>
-              <span class="edu-degree">{{ e.degree }}</span>
-              <span class="edu-detail">{{ e.institution }}{% if e.years %}, {{ e.years }}{% endif %}</span>
-            </li>
-            {% endfor %}
-          </ul>
-          {% endif %}
-          <ul class="person-contact">
-            {% if person.email %}<li><a href="mailto:{{ person.email }}">{{ person.email }}</a></li>{% endif %}
-            {% if person.website and person.website != "" %}<li><a href="{{ person.website }}">Personal website</a></li>{% endif %}
-            {% for item in site.profiles %}<li><a href="{{ item.url }}">{{ item.name }}</a></li>{% endfor %}
-          </ul>
-        </div>
-      </article>
-      {% endfor %}
-      </div>
-    {% else %}
       <ul class="members">
         {% for person in members %}
         <li class="member">
@@ -71,7 +41,6 @@ permalink: /people/
         </li>
         {% endfor %}
       </ul>
-    {% endif %}
   </section>
   {% endif %}
 {% endfor %}

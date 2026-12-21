@@ -18,18 +18,27 @@
 
 - type: submitted
   title: "Remote Sensing-Based Assessment of Soil Water Balance and Potential Groundwater Recharge in Peri-Urban Agricultural Landscapes of Kumasi, Ghana"
+  authors: ["Agyei, K. D.", "Gyamfi, C.", "Akyeampong, V.", "Tilahun, S."]
   venue: "Journal of Hydrology and Climate Change"
   themes: [groundwater, satellites]
 
 - type: submitted
   title: "Post-peak flood recession and cropland drainage after Bagre Dam spillage in the White Volta floodplain of northern Ghana"
+  authors: ["Sackey, M.", "Gyamfi, C.", "Ashiagbor, G.", "Anornu, G. K.", "Tilahun, S.", "Akyeampong, V."]
   venue: "Journal of Hydrology"
   themes: [catchments, satellites]
 
 - type: submitted
   title: "Reliability of Water Observations from Space for Reservoir Monitoring in Data Scarce Regions"
+  authors: ["Djokoto, K. M.", "Gyamfi, C.", "Anornu, G. K.", "Akyeampong, V.", "Tilahun, S."]
   venue: "International Journal of Applied Earth Observation and Geoinformation"
   themes: [satellites]
+
+- type: submitted
+  title: "Historical shoreline displacement along Ghana's Ada–Aflao corridor"
+  authors: ["Danban, M. K.", "Gyamfi, C.", "Akyeampong, V."]
+  venue: "African Journal of Geospatial Sciences"
+  themes: [satellites, climate]
 
 # ---------- Journal articles ----------
 

@@ -13,7 +13,7 @@
 #   alumni     true for former members (listed at the bottom of the People page)
 #   now        For alumni: where they went next
 #
-# The principal investigator can also list degrees under "education".
+# Dr. Gyamfi's own profile is in _data/about.yml (the "About me" page).
 #
 # To add a student, copy this example, remove the # signs, and fill it in:
 #
@@ -30,33 +30,27 @@
 #
 # Within each group, people appear in the order they are listed here.
 
-- name: Charles Gyamfi, PhD
-  pub_name: "Gyamfi, C."
-  group: Principal Investigator
-  title: Department of Civil Engineering, KNUST
-  photo: charles-gyamfi.jpg
-  email: charlesgyamfi@knust.edu.gh
-  bio: |
-    Dr. Charles Gyamfi leads the HUNE Lab in the Department of Civil
-    Engineering at Kwame Nkrumah University of Science and Technology. He is a
-    hydrologist and water resources engineer whose work asks how climate
-    change and land use change are altering rainfall, river flow, groundwater
-    and water quality, and how those changes play out across space and time.
-
-    His group works mainly in West African river basins, including the Volta,
-    Pra, Densu and Kulpawn, combining hydrological modelling, climate model
-    projections, satellite data and field measurements. His doctoral research
-    at Tshwane University of Technology modelled the hydrological effects of
-    land use change in the Olifants Basin, South Africa.
-  education:
-    - degree: PhD in Civil Engineering
-      institution: Tshwane University of Technology, Pretoria, South Africa
-    - degree: MSc in Water Resources Engineering and Management
-      institution: Kwame Nkrumah University of Science and Technology, Kumasi, Ghana
-    - degree: BSc in Civil Engineering
-      institution: Kwame Nkrumah University of Science and Technology, Kumasi, Ghana
-
 # ---------- PhD students ----------
+
+- name: Solomon Tawiah Apafo
+  pub_name: "Apafo, S. T."
+  group: PhD students
+  title: PhD candidate, Water Resources Engineering
+  photo: solomon-tawiah-apafo.jpg
+  bio: >-
+    Solomon Apafo is an Assistant Lecturer in Civil Engineering at Kumasi
+    Technical University and a PhD candidate specialising in Water Resources
+    Engineering. His research interests include hydrological modelling,
+    artificial intelligence, climate change, flood and drought risk
+    assessment, hydropower systems, and sustainable water resources
+    management.
+  research: >-
+    His doctoral research integrates machine learning, climate projections
+    and hydrological modelling to predict streamflow in the Black Volta Basin.
+    It seeks to address uncertainties associated with climate-induced floods
+    and droughts and their implications for Bui Dam operations, supporting
+    climate-resilient hydropower generation and sustainable water resources
+    management in Ghana.
 
 - name: John Kwame Tawiah
   pub_name: "Tawiah, J. K."

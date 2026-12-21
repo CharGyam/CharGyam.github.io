@@ -46,7 +46,6 @@ cream: "#F6F1E3"
 # Every person in _data/people.yml needs a "group" that matches one of these.
 # Groups with nobody in them are hidden automatically.
 people_groups:
-  - Principal investigator
   - PhD students
   - MPhil students
   - MSc students
@@ -67,6 +66,8 @@ baseurl: ""
 # The News page is ready but hidden until there is news: add items to
 # _data/news.yml, then add  - title: News / url: /news/  below.
 nav:
+  - title: About me
+    url: /about/
   - title: Research
     url: /research/
   - title: People

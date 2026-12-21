@@ -1,0 +1,58 @@
+# Content of the "About me" page (Dr. Charles Gyamfi).
+# Edit the text below; keep the indentation (spaces, not tabs) as it is.
+
+name: Charles Gyamfi, PhD
+# Name exactly as written in author lists, so it is shown in bold in publications
+pub_name: "Gyamfi, C."
+title: Senior Lecturer, Department of Civil Engineering, KNUST
+photo: charles-gyamfi.jpg
+email: charlesgyamfi@knust.edu.gh
+
+bio: |
+  Dr. Charles Gyamfi is a Senior Lecturer in the Department of Civil
+  Engineering at Kwame Nkrumah University of Science and Technology (KNUST),
+  where he leads the HUNE Lab. He is a hydrologist and water resources
+  engineer whose work asks how climate change and land use change are
+  altering rainfall, river flow, groundwater and water quality, and how those
+  changes play out across space and time.
+
+  His group works mainly in West African river basins, including the Volta,
+  Pra, Densu and Kulpawn, combining hydrological modelling, climate model
+  projections, satellite data and field measurements. His doctoral research
+  at Tshwane University of Technology modelled the hydrological effects of
+  land use change in the Olifants Basin, South Africa.
+
+# Academic ranks held, most recent first
+positions:
+  - role: Senior Lecturer
+    place: Department of Civil Engineering, KNUST
+    dates: August 2022 – present
+  - role: Lecturer
+    place: Department of Civil Engineering, KNUST
+    dates: February 2018 – July 2022
+
+# Courses taught
+courses:
+  - Elementary Fluid Mechanics
+  - Fluid Mechanics
+  - Hydraulic Engineering
+  - Students' Project Work
+  - Water Resources Management
+  - Hydropower Development
+  - River Basin Management
+  - Project Design and Master Plan
+  - Engineering in Society
+  - Hydrology
+  - Irrigation and Drainage Engineering
+  - Civil Engineering Design (CED)
+  - Applied Hydrology
+  - Individual Research Thesis
+  - Application of GIS and RS in Water Resources
+
+education:
+  - degree: PhD in Civil Engineering
+    institution: Tshwane University of Technology, Pretoria, South Africa
+  - degree: MSc in Water Resources Engineering and Management
+    institution: Kwame Nkrumah University of Science and Technology, Kumasi, Ghana
+  - degree: BSc in Civil Engineering
+    institution: Kwame Nkrumah University of Science and Technology, Kumasi, Ghana

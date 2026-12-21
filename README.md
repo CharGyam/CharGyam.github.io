@@ -46,6 +46,7 @@ in about a minute.
 |-----------------------------------------------|-----------------------------|
 | Lab name, email, address, research profile links, colours | `_config.yml`   |
 | Big headline, intro and picture on the home page | top of `index.html`      |
+| Dr. Gyamfi's About me page (bio, ranks, courses, education) | `_data/about.yml` |
 | Lab members and alumni                         | `_data/people.yml`         |
 | Publications                                   | `_data/publications.yml`   |
 | Gallery photos and captions                    | `_data/gallery.yml`        |
@@ -60,6 +61,8 @@ contains a colon (`:`) inside quotes.
 
 ### Photos
 
+- **About me photo:** replace `assets/img/people/charles-gyamfi.jpg`, or upload
+  a new file and change `photo:` in `_data/about.yml`.
 - **People:** upload a square photo to `assets/img/people/` (e.g. `ama-mensah.jpg`)
   and set `photo: ama-mensah.jpg` for that person. Anyone without a photo gets
   their initials. A head-and-shoulders crop about 800 × 800 pixels works best.
@@ -86,8 +89,11 @@ this when exporting or sharing).
 - Lab members are bolded automatically when an author name matches their
   `pub_name` in `people.yml` exactly (e.g. `Gyamfi, C.`). Give each new
   student a `pub_name` and their papers will show their name in bold too.
-- `type` is `journal`, `chapter` or `conference`; each type gets its own
-  section on the Publications page.
+- `type` is `journal`, `chapter`, `conference` or `submitted`; each type gets
+  its own section on the Publications page.
+- Group names in `people.yml` (e.g. `PhD students`) must match the
+  `people_groups` list in `_config.yml` exactly, capital letters included,
+  or that group is hidden.
 - `themes` links a paper to research themes (`climate`, `catchments`,
   `groundwater`, `quality`, `satellites`). The Research page shows each
   theme's newest papers, and its link filters the Publications page to that
