@@ -6,8 +6,10 @@ permalink: /people/
 {% assign current = site.data.people | where_exp: "p", "p.alumni != true" %}
 {% assign alumni = site.data.people | where: "alumni", true %}
 
+{% assign me = site.data.about %}
 <nav class="jump" aria-label="Groups">
   <ul>
+    {% if me.name %}<li><a href="#g-pi">Principal Investigator</a></li>{% endif %}
     {% for g in site.people_groups %}
     {% assign n = current | where: "group", g | size %}
     {% if n > 0 %}<li><a href="#g-{{ forloop.index }}">{{ g }} ({{ n }})</a></li>{% endif %}
@@ -15,6 +17,26 @@ permalink: /people/
     {% if alumni.size > 0 %}<li><a href="#g-alumni">Former members</a></li>{% endif %}
   </ul>
 </nav>
+
+{% if me.name %}
+<section class="people-group" aria-labelledby="g-pi" id="pi">
+  <h2 id="g-pi">Principal Investigator</h2>
+  <ul class="members">
+    <li class="member member-pi">
+      {% include avatar.html person=me %}
+      <div class="member-text">
+        <h3><a href="{{ '/about/' | relative_url }}">{{ me.name }}</a></h3>
+        <p class="person-title">{{ me.title }}</p>
+        {{ me.bio | markdownify }}
+        <ul class="person-contact">
+          {% if me.email %}<li><a href="mailto:{{ me.email }}">{{ me.email }}</a></li>{% endif %}
+          <li><a href="{{ '/about/' | relative_url }}">Academic ranks, courses taught and education</a></li>
+        </ul>
+      </div>
+    </li>
+  </ul>
+</section>
+{% endif %}
 
 {% for g in site.people_groups %}
   {% assign members = current | where: "group", g %}
