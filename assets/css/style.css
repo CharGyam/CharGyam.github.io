@@ -312,6 +312,9 @@ p { margin: 0 0 1em; }
 .member .person-title { margin: .25rem 0 .75rem; }
 .member-text p { margin-bottom: .75rem; }
 .member-contact { font-family: var(--sans); font-size: .92rem; }
+.member-pi h3 a { color: var(--ink); text-decoration: none; }
+.member-pi h3 a:hover { color: var(--accent); text-decoration: underline; }
+.member-pi .person-contact { margin-top: 1rem; }
 .member-research { border-left: 3px solid var(--accent-soft); padding-left: 1rem; margin-top: 1rem; }
 .research-label { font-size: .85rem; font-weight: 600; color: var(--accent); margin-bottom: .2rem !important; }
 .research-title { font-weight: 600; font-style: italic; line-height: 1.45; }
