@@ -32,6 +32,25 @@
 
 # ---------- PhD students ----------
 
+- name: Abigail Adjei
+  pub_name: "Adjei, A."
+  group: PhD students
+  title: PhD student, Water Resources Engineering and Management
+  photo: abigail-adjei.jpg
+  bio: >-
+    Abigail Adjei is a PhD student in Water Resources Engineering and
+    Management at RWESCK, KNUST, Ghana. She specialises in hydrogeochemistry,
+    isotope hydrology and GIS, with the aim of protecting vulnerable water
+    resources and human health from environmental contaminants. She adapts
+    readily to new environments and is keen to learn new skills to advance
+    professionally.
+  research_title: Tracking nutrient sources driving Harmful Algal Blooms (HABs) in the Lower Volta Basin using hydrochemistry and stable isotope studies
+  research: >-
+    Her research will identify the proportionate sources of the nutrients
+    causing HABs, a level of precision that traditional methods cannot
+    achieve, supporting sustainable water security and public health
+    protection.
+
 - name: Solomon Tawiah Apafo
   pub_name: "Apafo, S. T."
   group: PhD students
